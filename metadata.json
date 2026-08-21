@@ -1,0 +1,6 @@
+{
+  "name": "Just A Little Something 🎁",
+  "description": "A dreamy virtual gift website for a special online friend across time zones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

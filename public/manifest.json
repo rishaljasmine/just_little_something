@@ -1,0 +1,18 @@
+{
+  "name": "Just A Little Something 🎁",
+  "short_name": "Little Gift",
+  "description": "A heartfelt romantic gift made just for you.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060814",
+  "theme_color": "#0F0C29",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

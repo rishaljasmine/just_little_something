@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0B2E"/>
+      <stop offset="50%" stop-color="#0F0C29"/>
+      <stop offset="100%" stop-color="#05051A"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- App Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  
+  <!-- Subtle Glowing Ring -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#F472B6" stroke-width="2" stroke-dasharray="6 8" opacity="0.4"/>
+  <circle cx="256" cy="256" r="150" fill="#EC4899" opacity="0.15" filter="url(#glow)"/>
+  
+  <!-- Gift Box -->
+  <g transform="translate(136, 156)">
+    <!-- Box Base -->
+    <rect x="20" y="70" width="200" height="150" rx="20" fill="#241347" stroke="#F472B6" stroke-width="3"/>
+    
+    <!-- Vertical Ribbon -->
+    <rect x="100" y="70" width="40" height="150" fill="url(#ribbon)"/>
+    <!-- Horizontal Ribbon -->
+    <rect x="20" y="125" width="200" height="40" fill="url(#ribbon)"/>
+    
+    <!-- Box Lid -->
+    <rect x="8" y="40" width="224" height="42" rx="14" fill="#311A60" stroke="#F472B6" stroke-width="3"/>
+    <rect x="100" y="40" width="40" height="42" fill="url(#ribbon)"/>
+    
+    <!-- Bow Loops -->
+    <circle cx="85" cy="25" r="28" fill="none" stroke="#F472B6" stroke-width="12" filter="url(#glow)"/>
+    <circle cx="155" cy="25" r="28" fill="none" stroke="#F472B6" stroke-width="12" filter="url(#glow)"/>
+    <circle cx="120" cy="35" r="16" fill="#FDF2F8"/>
+  </g>
+  
+  <!-- Little Sparkles -->
+  <path d="M120 120 L125 135 L140 140 L125 145 L120 160 L115 145 L100 140 L115 135 Z" fill="#FDE047" opacity="0.9"/>
+  <path d="M390 130 L394 142 L406 146 L394 150 L390 162 L386 150 L374 146 L386 142 Z" fill="#F472B6" opacity="0.9"/>
+  <circle cx="380" cy="360" r="8" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="130" cy="370" r="6" fill="#F472B6" opacity="0.8"/>
+</svg>
